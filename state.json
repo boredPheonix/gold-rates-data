@@ -1,0 +1,20 @@
+{
+  "sig": "ff3656b05d62c075b27386e7b456a15cb1f582d8",
+  "ratesChangedAt": "2026-12-19T04:01:11.204Z",
+  "spotRef": {
+    "at": "2026-12-19T04:01:10Z",
+    "date": "2026-12-19",
+    "xauInrG": 10874.5,
+    "xagInrG": 127.561
+  },
+  "lastFullRefresh": "2026-12-19T14:45:21.978Z",
+  "checkedAt": "2026-12-19T14:45:21.978Z",
+  "lastSpot": {
+    "at": "2026-12-19T14:45:11Z",
+    "xauUsd": 3657.75,
+    "xagUsd": 42.906502,
+    "usdInr": 92.4707,
+    "xauInrG": 10874.5,
+    "xagInrG": 127.561
+  }
+}
